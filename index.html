@@ -162,6 +162,7 @@
     align-self:flex-start;font-size:0.75rem;padding:4px 10px;border-radius:999px;font-weight:600;
   }
   .status-progress{background:rgba(255,193,7,0.15);color:#ffc107;}
+  .status-stable{background:rgba(61,220,151,0.14);color:var(--success);}
   .status-soon{background:rgba(158,158,158,0.15);color:#bdbdbd;}
   .project-card .links{display:flex;gap:14px;font-size:0.85rem;}
   .project-card .links a{color:var(--accent);font-weight:600;}
@@ -322,11 +323,13 @@
   <div class="projects-grid">
     <div class="project-card">
       <div class="icon">&#128187;</div>
-      <span class="project-status status-progress">In aggiornamento</span>
+      <span class="project-status status-stable">Release stabile · v3.0.0</span>
       <h3>School Digital Hub</h3>
-      <p>Piattaforma di digitalizzazione scolastica con login basato su ruoli, dashboard personalizzate e backend PHP/MySQL. Attualmente in fase di revisione prima di una nuova pubblicazione.</p>
+      <p>Piattaforma per la digitalizzazione scolastica realizzata con PHP e MySQL. La versione 3.0.0 introduce routing strutturato, dashboard basate sui ruoli, gestione degli account e dei token API, log di audit e protezioni per sessioni e richieste CSRF. La qualità del codice è verificata da una pipeline CI con test automatici, analisi statica e controlli di dipendenza.</p>
       <div class="links">
-        <a href="https://github.com/DeMaio-27/school-digital-hub-v2" target="_blank">GitHub &rarr;</a>
+        <a href="https://github.com/DeMaio-27/school-digital-hub-v2" target="_blank" rel="noopener noreferrer">GitHub &rarr;</a>
+        <a href="https://github.com/DeMaio-27/school-digital-hub-v2/releases/tag/v3.0.0" target="_blank" rel="noopener noreferrer">Release v3.0.0 &rarr;</a>
+        <a href="https://github.com/DeMaio-27/school-digital-hub-v2/blob/main/v3/DEPLOYMENT.md" target="_blank" rel="noopener noreferrer">Deployment &rarr;</a>
       </div>
     </div>
     <div class="project-card">
